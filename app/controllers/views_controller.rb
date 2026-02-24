@@ -1,6 +1,10 @@
 class ViewsController < ApplicationController
   before_action :set_link
 
+  rescue_from ActiveRecord::RecordNotFound do |exception|
+    redirect_to root_path, notice: 'Link not found'
+  end
+
   def show
     @link.views.create!(
       ip: request.ip,
