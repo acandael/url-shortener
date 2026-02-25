@@ -3,6 +3,10 @@ class Link < ApplicationRecord
 
   validates :url, presence: true
 
+  after_save_commit if: :url_previously_changed? do
+    MetadataJob.perform_later(to_param)
+  end
+
   scope :recent_first, -> { order(created_at: :desc) }
 
   def self.find(id)
