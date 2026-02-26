@@ -6,6 +6,6 @@ class ApplicationController < ActionController::Base
   stale_when_importmap_changes
 
   def set_link
-    @link = Link.find(params[:id])
+    @link = Link.find_by_short_code(params[:id])
   end
 end

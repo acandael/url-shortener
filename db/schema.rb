@@ -19,7 +19,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_02_25_102906) do
     t.string "title"
     t.datetime "updated_at", null: false
     t.string "url"
-    t.string "user_id"
+    t.integer "user_id"
     t.integer "views_count"
   end
 
