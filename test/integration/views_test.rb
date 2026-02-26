@@ -1,6 +1,6 @@
 require "test_helper"
 
-class ViewTest < ActionDispatch::IntegrationTest
+class ViewsTest < ActionDispatch::IntegrationTest
   test "visiting a link records a view" do
     link = links(:one)
     original_views_count = link.views.count
