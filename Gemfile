@@ -68,6 +68,6 @@ group :test do
 end
 
 gem "chartkick", "~> 5.2"
-gem "groupdate", "~> 6.7"
+gem "groupdate", "~> 6.8"
 
 gem "devise", "~> 5.0"
